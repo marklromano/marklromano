@@ -25,17 +25,31 @@ a free update for its owners.
 Everything around a game that players touch before, between and after playing: title screen and menus, 92 ready-made
 settings, saves that survive crashes, first-time tours, and bug reports with the steps attached.
 
-## What I'm building
+### Bearing · Compass, minimap, waypoints and world map
+[Asset Store](https://assetstore.unity.com/publishers/160196) · [Product page](https://raregeometry.github.io/bearing/) · [Docs](https://raregeometry.github.io/bearing/docs/)
 
-More Rare Geometry tools are on their way to the Asset Store. Each one already has its page and full documentation on the website.
+Compass, minimap, world markers and a full-screen map built from your level.
+
+### Interactra · Interactive objects and runtime building
+[Asset Store](https://assetstore.unity.com/publishers/160196) · [Product page](https://raregeometry.github.io/interactra/) · [Docs](https://raregeometry.github.io/interactra/docs/)
+
+Make anything interactive, then let players build: doors, switches, keys, elevators, and runtime building with wiring.
+
+### Responsive FX · Hit feedback, footsteps and surface impacts
+[Asset Store](https://assetstore.unity.com/publishers/160196) · [Product page](https://raregeometry.github.io/responsive-fx/) · [Docs](https://raregeometry.github.io/responsive-fx/docs/)
+
+Game feel for every hit, step and impact: damage numbers, hitstop, footsteps, bullet marks and physics impacts.
+
+### Photoworthy · Photo mode and photography gameplay
+[Asset Store](https://assetstore.unity.com/publishers/160196) · [Product page](https://raregeometry.github.io/photoworthy/) · [Docs](https://raregeometry.github.io/photoworthy/docs/)
+
+Photo mode and photography gameplay: the camera knows what is in every photo and scores it.
+
+## What I'm building
 
 | Project | What it is | Status |
 |---|---|---|
 | **Pawnheads** | Co-op (1 to 4 players) physics comedy about storage-unit auctions, for PC / Steam | In development |
-| **[Bearing](https://raregeometry.github.io/bearing/)** | Compass, minimap, world markers and a full-screen map built from your level. [Docs](https://raregeometry.github.io/bearing/docs/) | Coming soon to the Asset Store |
-| **[Interactra](https://raregeometry.github.io/interactra/)** | Make anything interactive, then let players build: doors, switches, keys, elevators, and runtime building with wiring. [Docs](https://raregeometry.github.io/interactra/docs/) | Coming soon to the Asset Store |
-| **[Responsive FX](https://raregeometry.github.io/responsive-fx/)** | Game feel for every hit, step and impact: damage numbers, hitstop, footsteps, bullet marks and physics impacts. [Docs](https://raregeometry.github.io/responsive-fx/docs/) | Coming soon to the Asset Store |
-| **[Photoworthy](https://raregeometry.github.io/photoworthy/)** | Photo mode and photography gameplay: the camera knows what is in every photo and scores it. [Docs](https://raregeometry.github.io/photoworthy/docs/) | Coming soon to the Asset Store |
 | **Officehand** | AI office assistant for small commercial real estate offices. It drafts; a person approves. (Python, FastAPI) | In development |
 | **Small business websites** | Fast, hand-built sites for local businesses | Ongoing |
 
