@@ -62,9 +62,19 @@ Game feel for every hit, step and impact: damage numbers, hitstop, footsteps, bu
 
 Photo mode and photography gameplay: the camera knows what is in every photo and scores it.
 
+## Websites
+
+**▶ [Open the portfolio](https://markbuildsites.github.io/)** (four sites you can try in the browser)
+
+- **[Rare Geometry](https://raregeometry.github.io):** the live site for my own software tools, with product pages, docs and support.
+- **Wrackline Painting (sample design):** pick paint colors and see them on a house at different times of day.
+- **Spoonbill Boat Tours (sample design):** drag the tide on a harbor chart, then turn the boat and choose seats.
+- **Pinch & Pull Studio (sample design):** shape a pot, glaze it and fire it.
+
+The three sample businesses are invented.
+
 ## Other projects
 
-- **Small business websites:** fast, hand-built sites for local businesses.
 - **Pawnheads:** a co-op physics comedy game about storage-unit auctions, in development for PC.
 
 ## Skills and tools
