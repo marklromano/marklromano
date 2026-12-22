@@ -1,6 +1,6 @@
 # Hi, I'm Mark Romano
 
-I build tools and games in Unity and publish them on the Unity Asset Store as **[Rare Geometry](https://github.com/raregeometry)** (formerly Romano Assets).
+I build tools and games in Unity as **[Rare Geometry](https://github.com/raregeometry)** (formerly Romano Assets).
 I care about tools that non-programmers can actually use: one window, clear buttons, and nothing that breaks a project.
 
 🌐 **Website:** [raregeometry.github.io](https://raregeometry.github.io) &nbsp;·&nbsp;
@@ -10,7 +10,7 @@ I care about tools that non-programmers can actually use: one window, clear butt
 
 ---
 
-## What I've shipped
+## On the Asset Store
 
 ### Snapbuild · Unity level building tool
 [Asset Store page](https://assetstore.unity.com/packages/tools/level-design/snapbuild-prefab-world-builder-411146) · [Product page](https://raregeometry.github.io/snapbuild/) · [Docs](https://raregeometry.github.io/snapbuild/docs/)
@@ -25,23 +25,25 @@ a free update for its owners.
 Everything around a game that players touch before, between and after playing: title screen and menus, 92 ready-made
 settings, saves that survive crashes, first-time tours, and bug reports with the steps attached.
 
+## More Rare Geometry tools
+
 ### Bearing · Compass, minimap, waypoints and world map
-[Asset Store](https://assetstore.unity.com/publishers/160196) · [Product page](https://raregeometry.github.io/bearing/) · [Docs](https://raregeometry.github.io/bearing/docs/)
+[Product page](https://raregeometry.github.io/bearing/) · [Docs](https://raregeometry.github.io/bearing/docs/)
 
 Compass, minimap, world markers and a full-screen map built from your level.
 
 ### Interactra · Interactive objects and runtime building
-[Asset Store](https://assetstore.unity.com/publishers/160196) · [Product page](https://raregeometry.github.io/interactra/) · [Docs](https://raregeometry.github.io/interactra/docs/)
+[Product page](https://raregeometry.github.io/interactra/) · [Docs](https://raregeometry.github.io/interactra/docs/)
 
 Make anything interactive, then let players build: doors, switches, keys, elevators, and runtime building with wiring.
 
 ### Responsive FX · Hit feedback, footsteps and surface impacts
-[Asset Store](https://assetstore.unity.com/publishers/160196) · [Product page](https://raregeometry.github.io/responsive-fx/) · [Docs](https://raregeometry.github.io/responsive-fx/docs/)
+[Product page](https://raregeometry.github.io/responsive-fx/) · [Docs](https://raregeometry.github.io/responsive-fx/docs/)
 
 Game feel for every hit, step and impact: damage numbers, hitstop, footsteps, bullet marks and physics impacts.
 
 ### Photoworthy · Photo mode and photography gameplay
-[Asset Store](https://assetstore.unity.com/publishers/160196) · [Product page](https://raregeometry.github.io/photoworthy/) · [Docs](https://raregeometry.github.io/photoworthy/docs/)
+[Product page](https://raregeometry.github.io/photoworthy/) · [Docs](https://raregeometry.github.io/photoworthy/docs/)
 
 Photo mode and photography gameplay: the camera knows what is in every photo and scores it.
 
