@@ -14,10 +14,11 @@ Before that I spent several years running a 24-bed residence: leasing, billing, 
 
 ## Officehand · AI assistant for real estate offices
 
-An AI office assistant for small commercial real estate offices. It helps with property research, prospecting and
-document review. It drafts the work, and a person approves it. Built with Python and FastAPI, and still in development.
+**▶ [Try the clickable demo](https://marklromano.github.io/officehand-demo/)** (1-minute tour, no sign-in, made-up data)
 
-<!-- Add the public demo link here when it is ready. -->
+An AI office assistant for small real estate offices. It drafts email replies, writes a weekly market brief, finds local
+leads in public records and tracks follow-ups and lease dates. It drafts the work, and a person approves it. A 2026
+prototype that I planned and directed, built with AI coding tools in Python and FastAPI.
 
 ## Rare Geometry · Software tools I make and sell
 
