@@ -40,6 +40,11 @@ a free update for its owners.
 Everything around a game that players touch before, between and after playing: title screen and menus, 92 ready-made
 settings, saves that survive crashes, first-time tours, and bug reports with the steps attached.
 
+#### Responsive FX · Hit feedback, footsteps and surface impacts
+[Asset Store page](https://assetstore.unity.com/packages/templates/systems/responsive-fx-game-feel-for-every-hit-step-and-impact-428956) · [Product page](https://raregeometry.github.io/responsive-fx/) · [Docs](https://raregeometry.github.io/responsive-fx/docs/)
+
+Game feel for every hit, step and impact: damage numbers, hitstop, footsteps, bullet marks and physics impacts.
+
 ### More Rare Geometry tools
 
 #### Bearing · Compass, minimap, waypoints and world map
@@ -51,11 +56,6 @@ Compass, minimap, world markers and a full-screen map built from your level.
 [Product page](https://raregeometry.github.io/interactra/) · [Docs](https://raregeometry.github.io/interactra/docs/)
 
 Make anything interactive, then let players build: doors, switches, keys, elevators, and runtime building with wiring.
-
-#### Responsive FX · Hit feedback, footsteps and surface impacts
-[Product page](https://raregeometry.github.io/responsive-fx/) · [Docs](https://raregeometry.github.io/responsive-fx/docs/)
-
-Game feel for every hit, step and impact: damage numbers, hitstop, footsteps, bullet marks and physics impacts.
 
 #### Photoworthy · Photo mode and photography gameplay
 [Product page](https://raregeometry.github.io/photoworthy/) · [Docs](https://raregeometry.github.io/photoworthy/docs/)
