@@ -75,7 +75,7 @@ The three sample businesses are invented.
 
 ## Other projects
 
-- **Pawnheads:** a co-op physics comedy game about storage-unit auctions, in development for PC.
+- **[Pawn Heads](https://pawnheadsgame.github.io):** a co-op physics comedy game about winning storage-unit auctions and building a pawn shop empire, coming to Steam.
 
 ## Skills and tools
 
